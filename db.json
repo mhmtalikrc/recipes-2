@@ -1,0 +1,33 @@
+{
+  "recipes": [
+    {
+      "id": "1",
+      "name": "Mercimek Çorbası",
+      "category": "Çorba",
+      "time": 30,
+      "favori": true
+    },
+    {
+      "id": "2",
+      "name": "Menemen",
+      "category": "Kahvaltı",
+      "time": 15,
+      "favori": false
+},
+    {
+      "id": "3",
+      "name": "Sütlaç",
+      "category": "Tatlı",
+      "time": 45,
+      "favori": false
+    },
+    {
+      "id": "iLh559u538k",
+      "name": "Soğuk Baklava",
+      "category": "Tatlı",
+      "time": 60,
+      "favori": false
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
